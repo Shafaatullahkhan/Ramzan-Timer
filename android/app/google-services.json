@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "545490464874",
+    "project_id": "ramzan-timer-app",
+    "storage_bucket": "ramzan-timer-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545490464874:android:91c046a8fdf78543bada13",
+        "android_client_info": {
+          "package_name": "com.example.animals_sound_application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMOey7_sljFvZlOfVm6md5BKbD1f6RU4E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
